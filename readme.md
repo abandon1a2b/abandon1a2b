@@ -10,7 +10,7 @@
 ## About me
 
 - 💡 喜欢用代码解决问题，也享受把想法慢慢做成作品
-- 🪿 正在维护 [GooseForum](https://github.com/leancodebox/GooseForum)，一个基于 Go 与 Vue 3 的现代论坛系统
+- 🪿 正在维护 [GooseForum](https://github.com/leancodebox/GooseForum)，一个基于 Go 与 React 的现代论坛系统
 - 🌱 保持好奇，持续学习，偶尔折腾一些有趣、实用的小工具
 
 [![Blog](https://img.shields.io/badge/Blog-个人博客-0A66C2?style=flat-square&logo=githubpages&logoColor=white)](https://abandon1a2b.github.io/) [![GooseForum](https://img.shields.io/badge/GooseForum-Live_Demo-00ADD8?style=flat-square&logo=go&logoColor=white)](https://gooseforum.online/)
